@@ -281,17 +281,17 @@ img {
 
 .profile-card {
     position: relative;
-    width: 300px;
-    height: 350px;
+    width: 340px;
+    height: 370px;
     display: flex;
     justify-content: center;
     align-items: center;
 }
 
 .profile-image {
-    width: 270px;
-    height: 310px;
-    border-radius: 25px;
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
     overflow: hidden;
     border: 2px solid rgba(167,139,250,0.5);
     background: linear-gradient(135deg, #29234a, #111827);
